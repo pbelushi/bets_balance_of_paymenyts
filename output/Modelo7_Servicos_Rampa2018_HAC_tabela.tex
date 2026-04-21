@@ -1,0 +1,39 @@
+\begin{center}
+\begin{tabular}{lclc}
+\toprule
+\textbf{Dep. Variable:}      & Despesa\_Servicos\_Culturais & \textbf{  R-squared:         } &     0.327   \\
+\textbf{Model:}              &             OLS              & \textbf{  Adj. R-squared:    } &     0.315   \\
+\textbf{Method:}             &        Least Squares         & \textbf{  F-statistic:       } &     3.674   \\
+\textbf{Date:}               &       Tue, 21 Apr 2026       & \textbf{  Prob (F-statistic):} &  0.00311    \\
+\textbf{Time:}               &           13:40:39           & \textbf{  Log-Likelihood:    } &   -1668.5   \\
+\textbf{No. Observations:}   &               278            & \textbf{  AIC:               } &     3349.   \\
+\textbf{Df Residuals:}       &               272            & \textbf{  BIC:               } &     3371.   \\
+\textbf{Df Model:}           &                 5            & \textbf{                     } &             \\
+\textbf{Covariance Type:}    &             HAC              & \textbf{                     } &             \\
+\bottomrule
+\end{tabular}
+\begin{tabular}{lcccccc}
+                             & \textbf{coef} & \textbf{std err} & \textbf{z} & \textbf{P$> |$z$|$} & \textbf{[0.025} & \textbf{0.975]}  \\
+\midrule
+\textbf{const}               &    -120.9695  &      186.121     &    -0.650  &         0.516        &     -485.760    &      243.821     \\
+\textbf{Trend}               &       0.2182  &        0.165     &     1.319  &         0.187        &       -0.106    &        0.543     \\
+\textbf{Dummy\_2018}         &    -559.7855  &      457.523     &    -1.224  &         0.221        &    -1456.514    &      336.943     \\
+\textbf{Trend\_x\_Dummy2018} &       2.6375  &        2.128     &     1.239  &         0.215        &       -1.534    &        6.809     \\
+\textbf{IBC\_Br}             &       1.3720  &        1.784     &     0.769  &         0.442        &       -2.124    &        4.868     \\
+\textbf{Selic}               &       2.6622  &        3.738     &     0.712  &         0.476        &       -4.665    &        9.989     \\
+\bottomrule
+\end{tabular}
+\begin{tabular}{lclc}
+\textbf{Omnibus:}       & 37.447 & \textbf{  Durbin-Watson:     } &    0.183  \\
+\textbf{Prob(Omnibus):} &  0.000 & \textbf{  Jarque-Bera (JB):  } &   76.237  \\
+\textbf{Skew:}          &  0.698 & \textbf{  Prob(JB):          } & 2.79e-17  \\
+\textbf{Kurtosis:}      &  5.152 & \textbf{  Cond. No.          } & 6.40e+03  \\
+\bottomrule
+\end{tabular}
+%\caption{OLS Regression Results}
+\end{center}
+
+Notes: \newline
+ [1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 12 lags and without small sample correction \newline
+ [2] The condition number is large, 6.4e+03. This might indicate that there are \newline
+ strong multicollinearity or other numerical problems.

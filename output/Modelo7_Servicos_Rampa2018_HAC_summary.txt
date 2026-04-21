@@ -1,0 +1,31 @@
+                                OLS Regression Results                                
+======================================================================================
+Dep. Variable:     Despesa_Servicos_Culturais   R-squared:                       0.327
+Model:                                    OLS   Adj. R-squared:                  0.315
+Method:                         Least Squares   F-statistic:                     3.674
+Date:                        Tue, 21 Apr 2026   Prob (F-statistic):            0.00311
+Time:                                13:40:39   Log-Likelihood:                -1668.5
+No. Observations:                         278   AIC:                             3349.
+Df Residuals:                             272   BIC:                             3371.
+Df Model:                                   5                                         
+Covariance Type:                          HAC                                         
+=====================================================================================
+                        coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+const              -120.9695    186.121     -0.650      0.516    -485.760     243.821
+Trend                 0.2182      0.165      1.319      0.187      -0.106       0.543
+Dummy_2018         -559.7855    457.523     -1.224      0.221   -1456.514     336.943
+Trend_x_Dummy2018     2.6375      2.128      1.239      0.215      -1.534       6.809
+IBC_Br                1.3720      1.784      0.769      0.442      -2.124       4.868
+Selic                 2.6622      3.738      0.712      0.476      -4.665       9.989
+==============================================================================
+Omnibus:                       37.447   Durbin-Watson:                   0.183
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               76.237
+Skew:                           0.698   Prob(JB):                     2.79e-17
+Kurtosis:                       5.152   Cond. No.                     6.40e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 12 lags and without small sample correction
+[2] The condition number is large, 6.4e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.

@@ -1,0 +1,31 @@
+                              OLS Regression Results                              
+==================================================================================
+Dep. Variable:     Despesa_Transferencias   R-squared:                       0.320
+Model:                                OLS   Adj. R-squared:                  0.308
+Method:                     Least Squares   F-statistic:                     7.718
+Date:                    Tue, 21 Apr 2026   Prob (F-statistic):           8.34e-07
+Time:                            13:40:39   Log-Likelihood:                -1814.1
+No. Observations:                     278   AIC:                             3640.
+Df Residuals:                         272   BIC:                             3662.
+Df Model:                               5                                         
+Covariance Type:                      HAC                                         
+=====================================================================================
+                        coef    std err          z      P>|z|      [0.025      0.975]
+-------------------------------------------------------------------------------------
+const                23.5110    260.738      0.090      0.928    -487.525     534.547
+Trend                 0.4441      0.378      1.176      0.240      -0.296       1.184
+Dummy_2018         -766.9672    697.429     -1.100      0.271   -2133.904     599.969
+Trend_x_Dummy2018     3.8660      3.243      1.192      0.233      -2.490      10.222
+IBC_Br               -0.1668      2.373     -0.070      0.944      -4.819       4.485
+Selic                -0.9295      5.614     -0.166      0.868     -11.932      10.073
+==============================================================================
+Omnibus:                      110.332   Durbin-Watson:                   0.490
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              466.264
+Skew:                           1.627   Prob(JB):                    5.65e-102
+Kurtosis:                       8.447   Cond. No.                     6.40e+03
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity and autocorrelation robust (HAC) using 12 lags and without small sample correction
+[2] The condition number is large, 6.4e+03. This might indicate that there are
+strong multicollinearity or other numerical problems.
